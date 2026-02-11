@@ -27,7 +27,7 @@ clawhub install testflight-monitor
 Or clone from GitHub:
 ```bash
 cd ~/.openclaw/workspace/skills
-git clone https://github.com/jon-xo/testflight-monitor.git
+git clone https://github.com/jon-xo/testflight-monitor-skill.git testflight-monitor
 ```
 
 ## Quick Start
@@ -248,7 +248,7 @@ cd ~/.openclaw/workspace/skills/testflight-monitor
 
 ## Contributing
 
-**GitHub:** https://github.com/jon-xo/testflight-monitor  
+**GitHub:** https://github.com/jon-xo/testflight-monitor-skill  
 **Issues:** Report bugs or request features  
 **Pull Requests:** Improvements welcome
 
