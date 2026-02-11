@@ -26,7 +26,7 @@ clawhub install testflight-monitor
 
 ```bash
 cd ~/.openclaw/workspace/skills
-git clone https://github.com/YOUR_USERNAME/testflight-monitor.git
+git clone https://github.com/jon-xo/testflight-monitor.git
 ```
 
 ### Add URLs to Monitor
@@ -163,9 +163,9 @@ MIT License - see [LICENSE](LICENSE) file
 
 ## Links
 
-- **ClawHub:** https://clawhub.com/YOUR_USERNAME/testflight-monitor
+- **ClawHub:** https://clawhub.com/jon-xo/testflight-monitor
 - **OpenClaw Docs:** https://docs.openclaw.ai
-- **Report Issues:** https://github.com/YOUR_USERNAME/testflight-monitor/issues
+- **Report Issues:** https://github.com/jon-xo/testflight-monitor/issues
 
 ---
 
