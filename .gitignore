@@ -1,0 +1,25 @@
+# State files (user-specific)
+config/batch-state.json
+config/*.tmp
+
+# ClawHub metadata (auto-generated on install)
+_meta.json
+.clawhub/
+
+# User customizations (optional - can be committed if desired)
+# config/custom-codes.json
+# config/batch-config.json
+
+# Backup files
+*.bak
+*.backup
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

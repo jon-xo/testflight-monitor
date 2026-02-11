@@ -1,0 +1,11 @@
+{
+  "links": [
+    "https://testflight.apple.com/join/BnjD4BEf",
+    "https://testflight.apple.com/join/Sq8bYSnJ",
+    "https://testflight.apple.com/join/b9jMyOWt",
+    "https://testflight.apple.com/join/AShWXMYH",
+    "https://testflight.apple.com/join/s4rTJVPb"
+  ],
+  "interval_minutes": 60,
+  "comment": "interval_minutes: 30-180 (30min to 3hr)"
+}
